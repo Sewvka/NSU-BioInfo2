@@ -1,0 +1,5 @@
+submit HTTP 200 uuid=95413105-3f0d-47b9-aa4b-5fa7a0e09825
+query={"context": {"mode": "pairwise", "method": {"name": "fatcat-rigid"}, "structures": [{"format": "pdb", "selection": {"asym_id": "A"}}, {"format": "pdb", "selection": {"asym_id": "A"}}]}}
+poll HTTP 200 status=COMPLETE
+check: recomputed CA RMSD over 66 pairs=9.260, service RMSD=9.26
+summary={'TM-score': 0.19, 'similarity-score': 211.95, 'RMSD': 9.26, 'sequence-similarity': 0.23, 'sequence-identity': 0.12} aligned_pairs=66

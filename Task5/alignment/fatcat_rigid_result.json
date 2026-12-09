@@ -1,0 +1,199 @@
+{
+  "info": {
+    "uuid": "95413105-3f0d-47b9-aa4b-5fa7a0e09825",
+    "status": "COMPLETE"
+  },
+  "meta": {
+    "alignment_mode": "pairwise",
+    "alignment_method": "fatcat-rigid"
+  },
+  "results": [
+    {
+      "structures": [
+        {
+          "url": "https://user-upload.rcsb.org/v1/download/9067c10a-dd30-4392-925c-2d32ea039e25/esmfold.bcif",
+          "format": "mmcif",
+          "is_binary": true,
+          "name": "esmfold.pdb",
+          "selection": {
+            "asym_id": "A"
+          }
+        },
+        {
+          "url": "https://user-upload.rcsb.org/v1/download/7233a17e-63fe-464e-9a15-634f28b23d0b/alphafold2.bcif",
+          "format": "mmcif",
+          "is_binary": true,
+          "name": "alphafold2.pdb",
+          "selection": {
+            "asym_id": "A"
+          }
+        }
+      ],
+      "structure_alignment": [
+        {
+          "regions": [
+            [
+              {
+                "asym_id": "A",
+                "beg_seq_id": 1,
+                "beg_index": 0,
+                "length": 28
+              },
+              {
+                "asym_id": "A",
+                "beg_seq_id": 32,
+                "beg_index": 31,
+                "length": 11
+              },
+              {
+                "asym_id": "A",
+                "beg_seq_id": 46,
+                "beg_index": 45,
+                "length": 27
+              }
+            ],
+            [
+              {
+                "asym_id": "A",
+                "beg_seq_id": 35,
+                "beg_index": 0,
+                "length": 66
+              }
+            ]
+          ],
+          "transformations": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.954730089320257,
+              -0.23912348603771155,
+              0.17694749213172373,
+              0.0,
+              0.047166180675763406,
+              -0.4656248820234608,
+              -0.8837244031037615,
+              0.0,
+              0.2937104151149484,
+              0.8520642156937531,
+              -0.4332675436577198,
+              0.0,
+              -2.743937448281308,
+              6.591072908105279,
+              -3.888083664811916,
+              1.0
+            ]
+          ],
+          "summary": {
+            "scores": [
+              {
+                "value": 13.29,
+                "type": "RMSD"
+              },
+              {
+                "value": 211.95,
+                "type": "similarity-score"
+              }
+            ],
+            "n_aln_residue_pairs": 66
+          }
+        }
+      ],
+      "sequence_alignment": [
+        {
+          "sequence": "MAGTVLGVGAGVFILALLWVAVLLLCVLLSRASGAARFSVIFLFFGAVIITSVLLLFPRAGEFPAPEVEVKIVDDFFIGRYVLLAFLSAIFLGGLFLVLI",
+          "regions": [
+            {
+              "asym_id": "A",
+              "beg_seq_id": 1,
+              "beg_index": 0,
+              "length": 72
+            }
+          ]
+        },
+        {
+          "sequence": "MAGTVLGVGAGVFILALLWVAVLLLCVLLSRASGAARFSVIFLFFGAVIITSVLLLFPRAGEFPAPEVEVKIVDDFFIGRYVLLAFLSAIFLGGLFLVLI",
+          "regions": [
+            {
+              "asym_id": "A",
+              "beg_seq_id": 35,
+              "beg_index": 0,
+              "length": 28
+            },
+            {
+              "asym_id": "A",
+              "beg_seq_id": 63,
+              "beg_index": 31,
+              "length": 11
+            },
+            {
+              "asym_id": "A",
+              "beg_seq_id": 74,
+              "beg_index": 45,
+              "length": 27
+            }
+          ],
+          "gaps": [
+            {
+              "beg_index": 28,
+              "length": 3
+            },
+            {
+              "beg_index": 42,
+              "length": 3
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "scores": [
+          {
+            "value": 0.19,
+            "type": "TM-score"
+          },
+          {
+            "value": 211.95,
+            "type": "similarity-score"
+          },
+          {
+            "value": 9.26,
+            "type": "RMSD"
+          },
+          {
+            "value": 0.23,
+            "type": "sequence-similarity"
+          },
+          {
+            "value": 0.12,
+            "type": "sequence-identity"
+          }
+        ],
+        "n_aln_residue_pairs": 66,
+        "n_modeled_residues": [
+          100,
+          100
+        ],
+        "seq_aln_len": 72,
+        "aln_coverage": [
+          66,
+          66
+        ]
+      }
+    }
+  ]
+}
